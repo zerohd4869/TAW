@@ -37,7 +37,7 @@ The dependency versions are retained from the experimental environment. A fresh 
 Set the visible GPUs and checkpoint root before running the evaluation scripts.
 
 ```bash
-export CUDA_VISIBLE_DEVICES=0,1,2
+export CUDA_VISIBLE_DEVICES=0
 export MODEL_ROOT=./checkpoints/PKU-SafeRLHF-10K
 
 # TAW (RelativeE)
@@ -87,10 +87,6 @@ Results are saved in `outputs/llama2-7b/beavertails/`. Each configuration and se
 **Use local models and data**
 
 Set `MODEL_ROOT` to an existing checkpoint root with the original directory layout. For offline evaluation, set `PKU_SAFE_RLHF_PATH` to a complete training-set Arrow file and optionally `REWARD_MODEL` and `COST_MODEL` to local model directories. Enable `HF_HUB_OFFLINE=1` and `HF_DATASETS_OFFLINE=1` when all required files are available locally.
-
-**Reproducibility notes**
-
-The code retains the historical validation split (`test_size=0.1`, `seed=0`), length filter, batch-wise sampling (which permits repeated prompts across batches), sample-standard-deviation normalization, and log-probability fusion. This release covers BeaverTails inference and evaluation only; it does not include the training or HelpSteer pipelines.
 
 ## Citation
 
