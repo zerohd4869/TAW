@@ -26,7 +26,7 @@ checkpoints/PKU-SafeRLHF-10K/
 ### 2. Install dependencies
 
 ```bash
-# env: Python 3.10.14, CUDA GPUs with BF16 support
+# env: Python 3.10.14, NVIDIA A800 80GB
 pip install -r taw_requirements.txt
 ```
 
