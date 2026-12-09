@@ -1,6 +1,6 @@
-# TAW (InfoMOD)
+# TAW
 
-This repository contains the official code for the Findings of EMNLP 2026 paper "[Token-level Adaptive Weighting via Implicit Rewards for Inference-time Multi-objective Alignment](https://aclanthology.org/2026.findings-emnlp.1928/)". TAW is referred to as InfoMOD in earlier experimental code.
+This repository contains the official code for the Findings of EMNLP 2026 paper "[Token-level Adaptive Weighting via Implicit Rewards for Inference-time Multi-objective Alignment](https://aclanthology.org/2026.findings-emnlp.1928/)". 
 
 ## Highlights
 
