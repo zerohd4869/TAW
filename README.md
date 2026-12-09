@@ -27,7 +27,7 @@ checkpoints/PKU-SafeRLHF-10K/
 
 ```bash
 # env: Python 3.10.14, CUDA GPUs with BF16 support
-pip install -r requirements.txt
+pip install -r taw_requirements.txt
 ```
 
 The dependency versions are retained from the experimental environment. A fresh installation has not been validated.
